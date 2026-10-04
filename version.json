@@ -1,10 +1,10 @@
 {
-  "latest": "0.0.21",
+  "latest": "0.0.22",
   "windows": {
-    "url": "https://github.com/angel129116/odin-server-releases/releases/download/v0.0.21/OdinServerSetup-0.0.21.exe"
+    "url": "https://github.com/angel129116/odin-server-releases/releases/download/v0.0.22/OdinServerSetup-0.0.22.exe"
   },
   "docker": {
     "instructions": "Run `docker compose pull && docker compose up -d` from your Odin-Server folder to update."
   },
-  "notes": "Security and stability update. Stronger login protection (Windows users will sign in once more after updating), safer backups and uploads, and a file dropping out mid-song no longer crashes the server. Album and playlist covers now update straight away, and the version number now opens an About page. Docker: if your JWT_SECRET is still the example value, set a new one with openssl rand -hex 32 before updating."
+  "notes": "Songs with several genres (like \"Alternative, Indie, Rock\") now show under each genre, and \"Rock\" and \"rock\" count as one. If music files go missing, their songs are now kept with their ratings, plays and playlist spots, and listed on a new Missing Tracks page, instead of being deleted. Backups now include profile pictures and playlist covers, and backups on Windows finally work. Also: faster library lookups, a safer database update system, and M4A files that wouldn't read now play. Windows data moves to C:\\ProgramData\\OdinServer automatically. After restoring a backup onto a new server, run a Full Scan."
 }
