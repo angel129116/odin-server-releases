@@ -1,10 +1,10 @@
 {
-  "latest": "0.0.22",
+  "latest": "0.0.23",
   "windows": {
-    "url": "https://github.com/angel129116/odin-server-releases/releases/download/v0.0.22/OdinServerSetup-0.0.22.exe"
+    "url": "https://github.com/angel129116/odin-server-releases/releases/download/v0.0.23/OdinServerSetup-0.0.23.exe"
   },
   "docker": {
     "instructions": "Run `docker compose pull && docker compose up -d` from your Odin-Server folder to update."
   },
-  "notes": "Songs with several genres (like \"Alternative, Indie, Rock\") now show under each genre, and \"Rock\" and \"rock\" count as one. If music files go missing, their songs are now kept with their ratings, plays and playlist spots, and listed on a new Missing Tracks page, instead of being deleted. Backups now include profile pictures and playlist covers, and backups on Windows finally work. Also: faster library lookups, a safer database update system, and M4A files that wouldn't read now play. Windows data moves to C:\\ProgramData\\OdinServer automatically. After restoring a backup onto a new server, run a Full Scan."
+  "notes": "A new Genre page for every genre, with Albums, Artists and Songs, plus Sort and Grid/List on Songs and Albums. Start Station: an endless mix of songs like a song, artist or album, from your own library (smarter with a Last.fm key), which you can save as a playlist. Continuous Play now picks similar songs. Every user can connect their own Last.fm account in Settings to scrobble everything they play, on the web, iPhone and Android (admins: add your Last.fm shared secret next to the API key). App search shows up to 25 results per section."
 }
