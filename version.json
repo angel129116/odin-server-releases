@@ -1,10 +1,10 @@
 {
-  "latest": "0.0.23",
+  "latest": "0.0.24",
   "windows": {
-    "url": "https://github.com/angel129116/odin-server-releases/releases/download/v0.0.23/OdinServerSetup-0.0.23.exe"
+    "url": "https://github.com/angel129116/odin-server-releases/releases/download/v0.0.24/OdinServerSetup-0.0.24.exe"
   },
   "docker": {
     "instructions": "Run `docker compose pull && docker compose up -d` from your Odin-Server folder to update."
   },
-  "notes": "A new Genre page for every genre, with Albums, Artists and Songs, plus Sort and Grid/List on Songs and Albums. Start Station: an endless mix of songs like a song, artist or album, from your own library (smarter with a Last.fm key), which you can save as a playlist. Continuous Play now picks similar songs. Every user can connect their own Last.fm account in Settings to scrobble everything they play, on the web, iPhone and Android (admins: add your Last.fm shared secret next to the API key). App search shows up to 25 results per section."
+  "notes": "A new-look Genres page: genres are grouped under artwork tiles (Rock, Folk, Dance and more), so Folk Rock and Indie Folk both show under Folk. Tap a tile for every album, artist and song in that group; genres that fit no group are listed under More genres. Windows: the installer now opens Odin's port in Windows Firewall, so phones and other devices on your network can connect."
 }
