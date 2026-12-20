@@ -1,10 +1,10 @@
 {
-  "latest": "0.0.24",
+  "latest": "0.0.25",
   "windows": {
-    "url": "https://github.com/angel129116/odin-server-releases/releases/download/v0.0.24/OdinServerSetup-0.0.24.exe"
+    "url": "https://github.com/angel129116/odin-server-releases/releases/download/v0.0.25/OdinServerSetup-0.0.25.exe"
   },
   "docker": {
     "instructions": "Run `docker compose pull && docker compose up -d` from your Odin-Server folder to update."
   },
-  "notes": "A new-look Genres page: genres are grouped under artwork tiles (Rock, Folk, Dance and more), so Folk Rock and Indie Folk both show under Folk. Tap a tile for every album, artist and song in that group; genres that fit no group are listed under More genres. Windows: the installer now opens Odin's port in Windows Firewall, so phones and other devices on your network can connect."
+  "notes": "Odin Rewind, your year in music. Edit albums and songs, with scans keeping your changes. Internet radio and ListenBrainz scrobbling, now that Last.fm needs a paid account. Faster pages, smarter search, and Odin remembers your song and queue. Please run a Full Scan after updating."
 }
